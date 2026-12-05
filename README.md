@@ -144,12 +144,14 @@ The email's instruction, "Don't Trust Your Eyes," and the PDF's reference to thi
 
 ```text
 Email-Threat-Investigation-CoCanDa/
+├── download/PuzzuleToCoCanDa
+    ├──DaughtersCrown.jpeg
+    ├──GoodJobMajor.pdf
+    ├──Money.xlsx
 ├── README.md
-├── .gitignore
-├── evidence/
-│   └── investigation-findings.md
-├── report/
-│   └── investigation-summary.md
+├── scenario.txt
+├── Explaination.txt
+├── A Hope to CoCanDa.eml
 └── screenshots/
     ├── 01-investigation-step.png
     ├── 02-investigation-step.png
